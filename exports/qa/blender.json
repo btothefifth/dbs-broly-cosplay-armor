@@ -1,0 +1,15 @@
+{
+  "Blender": "4.5.3 LTS",
+  "linked_libraries": 0,
+  "file_images": 0,
+  "print_frames_checked": 31,
+  "collections": {
+    "00_FIT_PROXY  \u2022  estimates only": 4,
+    "10_MASTER_FORM  \u2022  continuous quarters": 9,
+    "20_ASSEMBLED_ARMOR": 21,
+    "30_SPLIT_PRINT_PARTS": 31,
+    "40_HARDWARE_GUIDES  \u2022  slot centers": 30,
+    "50_PRINT_LAYOUTS  \u2022  isolate one ID": 31,
+    "60_RENDER_CAMERAS": 11
+  }
+}

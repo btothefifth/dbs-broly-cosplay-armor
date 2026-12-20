@@ -1,0 +1,1539 @@
+[
+  {
+    "id": "BK-L-D",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 7,
+          "sliced_time_with_cache": 3,
+          "triangle_count": 64368,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.2,
+    "last_model_z": 205.4,
+    "layers_including_support": 1537,
+    "model_layers": 1027,
+    "xy_extrusion_bounds": [
+      23.385,
+      18.065,
+      236.455,
+      229.278
+    ],
+    "edge_mm": 18.07,
+    "excluded_corner_mm": 6.59,
+    "estimated_first_model_contact_mm2": 958.1,
+    "features_g": {
+      "Inner wall": 161.944,
+      "Outer wall": 50.901,
+      "Overhang wall": 0.031,
+      "Sparse infill": 1.623,
+      "Internal solid infill": 28.832,
+      "Top surface": 0.102,
+      "Bottom surface": 0.022,
+      "Gap infill": 18.628,
+      "Brim": 0.588,
+      "Support": 5.713,
+      "Support interface": 0.41,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "BK-L-U",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 16,
+          "sliced_time_with_cache": 5,
+          "triangle_count": 44656,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.2,
+    "last_model_z": 216.4,
+    "layers_including_support": 1082,
+    "model_layers": 1082,
+    "xy_extrusion_bounds": [
+      24.16,
+      19.397,
+      236.706,
+      233.437
+    ],
+    "edge_mm": 19.29,
+    "excluded_corner_mm": 116.59,
+    "estimated_first_model_contact_mm2": 958.3,
+    "features_g": {
+      "Inner wall": 123.076,
+      "Outer wall": 38.548,
+      "Overhang wall": 0.414,
+      "Sparse infill": 10.423,
+      "Internal solid infill": 38.944,
+      "Top surface": 0.194,
+      "Bottom surface": 0.022,
+      "Bridge": 0.237,
+      "Internal Bridge": 0.325,
+      "Gap infill": 9.889,
+      "Brim": 0.588,
+      "Support": 44.099,
+      "Support interface": 0.313,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "BK-R-D",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 5,
+          "sliced_time_with_cache": 2,
+          "triangle_count": 64444,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.2,
+    "last_model_z": 205.4,
+    "layers_including_support": 1502,
+    "model_layers": 1027,
+    "xy_extrusion_bounds": [
+      19.545,
+      18.066,
+      232.61,
+      229.278
+    ],
+    "edge_mm": 18.07,
+    "excluded_corner_mm": 59.27,
+    "estimated_first_model_contact_mm2": 958.6,
+    "features_g": {
+      "Inner wall": 161.941,
+      "Outer wall": 50.9,
+      "Overhang wall": 0.031,
+      "Sparse infill": 1.622,
+      "Internal solid infill": 28.799,
+      "Top surface": 0.102,
+      "Bottom surface": 0.022,
+      "Gap infill": 18.636,
+      "Brim": 0.588,
+      "Support": 5.766,
+      "Support interface": 0.397,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "BK-R-U",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 5,
+          "sliced_time_with_cache": 2,
+          "triangle_count": 44512,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.2,
+    "last_model_z": 216.4,
+    "layers_including_support": 1699,
+    "model_layers": 1082,
+    "xy_extrusion_bounds": [
+      24.111,
+      18.66,
+      236.658,
+      237.164
+    ],
+    "edge_mm": 18.66,
+    "excluded_corner_mm": 9.25,
+    "estimated_first_model_contact_mm2": 959.2,
+    "features_g": {
+      "Inner wall": 123.055,
+      "Outer wall": 38.54,
+      "Overhang wall": 0.415,
+      "Sparse infill": 10.434,
+      "Internal solid infill": 38.98,
+      "Top surface": 0.194,
+      "Bottom surface": 0.023,
+      "Bridge": 0.238,
+      "Internal Bridge": 0.335,
+      "Gap infill": 9.886,
+      "Brim": 0.588,
+      "Support": 165.245,
+      "Support interface": 2.861,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "CP-20",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 0,
+          "sliced_time_with_cache": 0,
+          "triangle_count": 12,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.2,
+    "last_model_z": 20.0,
+    "layers_including_support": 100,
+    "model_layers": 100,
+    "xy_extrusion_bounds": [
+      118.21,
+      116.21,
+      137.79,
+      135.79
+    ],
+    "edge_mm": 116.21,
+    "excluded_corner_mm": 133.5,
+    "estimated_first_model_contact_mm2": 370.8,
+    "features_g": {
+      "Inner wall": 2.105,
+      "Outer wall": 0.719,
+      "Sparse infill": 1.114,
+      "Internal solid infill": 0.485,
+      "Top surface": 0.091,
+      "Bottom surface": 0.063,
+      "Internal Bridge": 0.096,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "CP-FIT",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 1,
+          "sliced_time_with_cache": 1,
+          "triangle_count": 3900,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.4,
+    "last_model_z": 21.8,
+    "layers_including_support": 109,
+    "model_layers": 108,
+    "xy_extrusion_bounds": [
+      28.159,
+      72.256,
+      225.739,
+      182.585
+    ],
+    "edge_mm": 28.16,
+    "excluded_corner_mm": 76.86,
+    "estimated_first_model_contact_mm2": 0.0,
+    "features_g": {
+      "Inner wall": 13.78,
+      "Outer wall": 4.474,
+      "Overhang wall": 0.111,
+      "Sparse infill": 0.426,
+      "Internal solid infill": 2.346,
+      "Top surface": 0.088,
+      "Internal Bridge": 0.032,
+      "Gap infill": 1.764,
+      "Brim": 0.101,
+      "Support": 1.086,
+      "Support interface": 0.614,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "CP-H2",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 1,
+          "sliced_time_with_cache": 0,
+          "triangle_count": 468,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.2,
+    "last_model_z": 3.8,
+    "layers_including_support": 19,
+    "model_layers": 19,
+    "xy_extrusion_bounds": [
+      114.71,
+      114.21,
+      141.29,
+      137.79
+    ],
+    "edge_mm": 114.21,
+    "excluded_corner_mm": 131.13,
+    "estimated_first_model_contact_mm2": 514.8,
+    "features_g": {
+      "Inner wall": 0.682,
+      "Outer wall": 0.224,
+      "Sparse infill": 0.132,
+      "Internal solid infill": 0.608,
+      "Top surface": 0.125,
+      "Bottom surface": 0.075,
+      "Internal Bridge": 0.119,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "CP-H3",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 0,
+          "sliced_time_with_cache": 0,
+          "triangle_count": 600,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.2,
+    "last_model_z": 3.8,
+    "layers_including_support": 19,
+    "model_layers": 19,
+    "xy_extrusion_bounds": [
+      114.71,
+      114.21,
+      141.29,
+      137.79
+    ],
+    "edge_mm": 114.21,
+    "excluded_corner_mm": 131.13,
+    "estimated_first_model_contact_mm2": 509.8,
+    "features_g": {
+      "Inner wall": 0.691,
+      "Outer wall": 0.227,
+      "Sparse infill": 0.13,
+      "Internal solid infill": 0.594,
+      "Top surface": 0.123,
+      "Bottom surface": 0.073,
+      "Internal Bridge": 0.117,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "CP-H4",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 0,
+          "sliced_time_with_cache": 0,
+          "triangle_count": 732,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.2,
+    "last_model_z": 3.8,
+    "layers_including_support": 19,
+    "model_layers": 19,
+    "xy_extrusion_bounds": [
+      114.71,
+      114.21,
+      141.29,
+      137.79
+    ],
+    "edge_mm": 114.21,
+    "excluded_corner_mm": 131.13,
+    "estimated_first_model_contact_mm2": 504.8,
+    "features_g": {
+      "Inner wall": 0.7,
+      "Outer wall": 0.231,
+      "Sparse infill": 0.125,
+      "Internal solid infill": 0.579,
+      "Top surface": 0.122,
+      "Bottom surface": 0.071,
+      "Internal Bridge": 0.114,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "CP-PIN",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 0,
+          "sliced_time_with_cache": 0,
+          "triangle_count": 2460,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.2,
+    "last_model_z": 6.6,
+    "layers_including_support": 33,
+    "model_layers": 33,
+    "xy_extrusion_bounds": [
+      117.21,
+      115.21,
+      138.79,
+      136.79
+    ],
+    "edge_mm": 115.21,
+    "excluded_corner_mm": 134.07,
+    "estimated_first_model_contact_mm2": 430.7,
+    "features_g": {
+      "Inner wall": 0.425,
+      "Outer wall": 0.154,
+      "Sparse infill": 0.11,
+      "Internal solid infill": 0.607,
+      "Top surface": 0.101,
+      "Bottom surface": 0.078,
+      "Internal Bridge": 0.123,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "CP-SEAM-A",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 0,
+          "sliced_time_with_cache": 0,
+          "triangle_count": 1928,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.2,
+    "last_model_z": 31.6,
+    "layers_including_support": 158,
+    "model_layers": 158,
+    "xy_extrusion_bounds": [
+      97.74,
+      95.9,
+      163.019,
+      158.667
+    ],
+    "edge_mm": 92.98,
+    "excluded_corner_mm": 120.39,
+    "estimated_first_model_contact_mm2": 418.5,
+    "features_g": {
+      "Inner wall": 5.457,
+      "Outer wall": 1.817,
+      "Sparse infill": 0.388,
+      "Internal solid infill": 3.37,
+      "Top surface": 0.009,
+      "Bottom surface": 0.042,
+      "Gap infill": 0.154,
+      "Brim": 0.165,
+      "Support": 0.945,
+      "Support interface": 0.621,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "CP-SEAM-B",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 0,
+          "sliced_time_with_cache": 0,
+          "triangle_count": 1928,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.2,
+    "last_model_z": 30.0,
+    "layers_including_support": 150,
+    "model_layers": 150,
+    "xy_extrusion_bounds": [
+      93.823,
+      89.277,
+      157.425,
+      167.546
+    ],
+    "edge_mm": 88.45,
+    "excluded_corner_mm": 107.83,
+    "estimated_first_model_contact_mm2": 421.7,
+    "features_g": {
+      "Inner wall": 6.603,
+      "Outer wall": 2.165,
+      "Sparse infill": 0.191,
+      "Internal solid infill": 2.623,
+      "Bottom surface": 0.043,
+      "Gap infill": 0.36,
+      "Brim": 0.174,
+      "Support": 0.053,
+      "Support interface": 0.077,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "CP-SPLICE",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 0,
+          "sliced_time_with_cache": 0,
+          "triangle_count": 2324,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.2,
+    "last_model_z": 32.4,
+    "layers_including_support": 165,
+    "model_layers": 162,
+    "xy_extrusion_bounds": [
+      97.292,
+      92.952,
+      154.708,
+      162.304
+    ],
+    "edge_mm": 92.95,
+    "excluded_corner_mm": 114.65,
+    "estimated_first_model_contact_mm2": 1.5,
+    "features_g": {
+      "Inner wall": 4.746,
+      "Outer wall": 1.701,
+      "Overhang wall": 0.009,
+      "Internal solid infill": 0.915,
+      "Gap infill": 0.338,
+      "Brim": 0.01,
+      "Support": 2.159,
+      "Support interface": 0.825,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "CP-WEB",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 0,
+          "sliced_time_with_cache": 0,
+          "triangle_count": 4040,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.2,
+    "last_model_z": 62.4,
+    "layers_including_support": 437,
+    "model_layers": 312,
+    "xy_extrusion_bounds": [
+      115.324,
+      103.698,
+      139.166,
+      152.371
+    ],
+    "edge_mm": 103.63,
+    "excluded_corner_mm": 125.21,
+    "estimated_first_model_contact_mm2": 5.7,
+    "features_g": {
+      "Inner wall": 7.398,
+      "Outer wall": 2.568,
+      "Overhang wall": 0.026,
+      "Sparse infill": 0.075,
+      "Internal solid infill": 0.628,
+      "Gap infill": 1.05,
+      "Brim": 0.076,
+      "Support": 0.536,
+      "Support interface": 0.05,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "FR-L-D",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 6,
+          "sliced_time_with_cache": 4,
+          "triangle_count": 61252,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.2,
+    "last_model_z": 205.8,
+    "layers_including_support": 1492,
+    "model_layers": 1029,
+    "xy_extrusion_bounds": [
+      25.469,
+      28.26,
+      233.575,
+      228.265
+    ],
+    "edge_mm": 22.43,
+    "excluded_corner_mm": 154.89,
+    "estimated_first_model_contact_mm2": 1229.3,
+    "features_g": {
+      "Inner wall": 155.311,
+      "Outer wall": 48.808,
+      "Overhang wall": 0.033,
+      "Sparse infill": 6.769,
+      "Internal solid infill": 21.348,
+      "Top surface": 0.08,
+      "Bottom surface": 0.094,
+      "Internal Bridge": 0.268,
+      "Gap infill": 21.297,
+      "Brim": 0.529,
+      "Support": 5.523,
+      "Support interface": 1.133,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "FR-L-U",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 1,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 13,
+          "sliced_time_with_cache": 3,
+          "triangle_count": 35564,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.2,
+    "last_model_z": 216.4,
+    "layers_including_support": 1082,
+    "model_layers": 1082,
+    "xy_extrusion_bounds": [
+      18.043,
+      20.059,
+      239.371,
+      231.676
+    ],
+    "edge_mm": 16.63,
+    "excluded_corner_mm": 28.74,
+    "estimated_first_model_contact_mm2": 1232.9,
+    "features_g": {
+      "Inner wall": 107.024,
+      "Outer wall": 33.6,
+      "Overhang wall": 0.374,
+      "Sparse infill": 11.957,
+      "Internal solid infill": 37.767,
+      "Top surface": 0.191,
+      "Bottom surface": 0.095,
+      "Bridge": 0.236,
+      "Internal Bridge": 0.324,
+      "Gap infill": 6.449,
+      "Brim": 0.533,
+      "Support": 33.585,
+      "Support interface": 0.304,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "FR-R-D",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 1,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 5,
+          "sliced_time_with_cache": 3,
+          "triangle_count": 61256,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.2,
+    "last_model_z": 205.8,
+    "layers_including_support": 1486,
+    "model_layers": 1029,
+    "xy_extrusion_bounds": [
+      22.425,
+      28.26,
+      230.532,
+      228.269
+    ],
+    "edge_mm": 22.42,
+    "excluded_corner_mm": 30.72,
+    "estimated_first_model_contact_mm2": 1228.8,
+    "features_g": {
+      "Inner wall": 155.321,
+      "Outer wall": 48.812,
+      "Overhang wall": 0.033,
+      "Sparse infill": 6.772,
+      "Internal solid infill": 21.318,
+      "Top surface": 0.08,
+      "Bottom surface": 0.094,
+      "Internal Bridge": 0.268,
+      "Gap infill": 21.29,
+      "Brim": 0.54,
+      "Support": 5.836,
+      "Support interface": 1.117,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "FR-R-U",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 1,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 12,
+          "sliced_time_with_cache": 3,
+          "triangle_count": 35564,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.2,
+    "last_model_z": 216.4,
+    "layers_including_support": 1082,
+    "model_layers": 1082,
+    "xy_extrusion_bounds": [
+      16.642,
+      20.059,
+      237.961,
+      231.676
+    ],
+    "edge_mm": 16.64,
+    "excluded_corner_mm": 55.65,
+    "estimated_first_model_contact_mm2": 1229.9,
+    "features_g": {
+      "Inner wall": 107.024,
+      "Outer wall": 33.6,
+      "Overhang wall": 0.374,
+      "Sparse infill": 11.959,
+      "Internal solid infill": 37.761,
+      "Top surface": 0.191,
+      "Bottom surface": 0.094,
+      "Bridge": 0.236,
+      "Internal Bridge": 0.327,
+      "Gap infill": 6.444,
+      "Brim": 0.532,
+      "Support": 34.36,
+      "Support interface": 0.309,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "IN-BD",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 1,
+          "sliced_time_with_cache": 1,
+          "triangle_count": 27740,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.2,
+    "last_model_z": 120.8,
+    "layers_including_support": 732,
+    "model_layers": 604,
+    "xy_extrusion_bounds": [
+      44.155,
+      109.676,
+      211.856,
+      140.72
+    ],
+    "edge_mm": 44.14,
+    "excluded_corner_mm": 87.75,
+    "estimated_first_model_contact_mm2": 5.1,
+    "features_g": {
+      "Inner wall": 46.584,
+      "Outer wall": 14.779,
+      "Overhang wall": 0.04,
+      "Sparse infill": 12.191,
+      "Internal solid infill": 0.278,
+      "Gap infill": 0.163,
+      "Brim": 0.019,
+      "Support": 0.651,
+      "Support interface": 0.301,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "IN-BU",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 2,
+          "sliced_time_with_cache": 1,
+          "triangle_count": 24980,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.4,
+    "last_model_z": 134.6,
+    "layers_including_support": 673,
+    "model_layers": 672,
+    "xy_extrusion_bounds": [
+      36.872,
+      91.666,
+      219.128,
+      163.043
+    ],
+    "edge_mm": 36.87,
+    "excluded_corner_mm": 85.61,
+    "estimated_first_model_contact_mm2": 0.0,
+    "features_g": {
+      "Inner wall": 51.952,
+      "Outer wall": 16.469,
+      "Overhang wall": 0.093,
+      "Sparse infill": 13.02,
+      "Internal solid infill": 14.459,
+      "Top surface": 0.007,
+      "Gap infill": 0.152,
+      "Brim": 0.03,
+      "Support": 2.134,
+      "Support interface": 1.061,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "IN-F",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 1,
+          "sliced_time_with_cache": 0,
+          "triangle_count": 27112,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.2,
+    "last_model_z": 135.8,
+    "layers_including_support": 679,
+    "model_layers": 679,
+    "xy_extrusion_bounds": [
+      48.33,
+      109.358,
+      207.666,
+      145.201
+    ],
+    "edge_mm": 48.33,
+    "excluded_corner_mm": 100.07,
+    "estimated_first_model_contact_mm2": 4.6,
+    "features_g": {
+      "Inner wall": 49.502,
+      "Outer wall": 15.686,
+      "Overhang wall": 0.034,
+      "Sparse infill": 13.226,
+      "Internal solid infill": 0.315,
+      "Top surface": 0.01,
+      "Gap infill": 0.14,
+      "Brim": 0.023,
+      "Support": 0.302,
+      "Support interface": 0.267,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "J-BK-D",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 0,
+          "sliced_time_with_cache": 0,
+          "triangle_count": 8204,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.2,
+    "last_model_z": 35.4,
+    "layers_including_support": 177,
+    "model_layers": 177,
+    "xy_extrusion_bounds": [
+      42.171,
+      103.924,
+      216.242,
+      148.08
+    ],
+    "edge_mm": 39.76,
+    "excluded_corner_mm": 79.82,
+    "estimated_first_model_contact_mm2": 1.3,
+    "features_g": {
+      "Inner wall": 10.504,
+      "Outer wall": 4.978,
+      "Overhang wall": 0.077,
+      "Top surface": 0.063,
+      "Gap infill": 0.009,
+      "Brim": 0.014,
+      "Support": 0.833,
+      "Support interface": 0.313,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "J-BK-L",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 1,
+          "sliced_time_with_cache": 1,
+          "triangle_count": 6680,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.4,
+    "last_model_z": 31.2,
+    "layers_including_support": 156,
+    "model_layers": 155,
+    "xy_extrusion_bounds": [
+      42.621,
+      86.669,
+      211.042,
+      163.768
+    ],
+    "edge_mm": 42.62,
+    "excluded_corner_mm": 127.25,
+    "estimated_first_model_contact_mm2": 0.0,
+    "features_g": {
+      "Inner wall": 11.267,
+      "Outer wall": 5.328,
+      "Overhang wall": 0.046,
+      "Gap infill": 0.503,
+      "Brim": 0.333,
+      "Support": 0.046,
+      "Support interface": 0.147,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "J-BK-R",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 1,
+          "sliced_time_with_cache": 1,
+          "triangle_count": 6728,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.4,
+    "last_model_z": 31.2,
+    "layers_including_support": 156,
+    "model_layers": 155,
+    "xy_extrusion_bounds": [
+      44.958,
+      86.669,
+      213.379,
+      163.768
+    ],
+    "edge_mm": 42.62,
+    "excluded_corner_mm": 66.07,
+    "estimated_first_model_contact_mm2": 0.0,
+    "features_g": {
+      "Inner wall": 11.267,
+      "Outer wall": 5.328,
+      "Overhang wall": 0.046,
+      "Gap infill": 0.502,
+      "Brim": 0.332,
+      "Support": 0.054,
+      "Support interface": 0.144,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "J-BK-U",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 0,
+          "sliced_time_with_cache": 0,
+          "triangle_count": 5972,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.4,
+    "last_model_z": 39.2,
+    "layers_including_support": 196,
+    "model_layers": 195,
+    "xy_extrusion_bounds": [
+      65.642,
+      104.048,
+      190.356,
+      151.082
+    ],
+    "edge_mm": 65.64,
+    "excluded_corner_mm": 121.47,
+    "estimated_first_model_contact_mm2": 0.0,
+    "features_g": {
+      "Inner wall": 9.47,
+      "Outer wall": 4.517,
+      "Overhang wall": 0.045,
+      "Top surface": 0.003,
+      "Gap infill": 0.328,
+      "Brim": 0.037,
+      "Support": 0.304,
+      "Support interface": 0.272,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "J-FR-D",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 0,
+          "sliced_time_with_cache": 0,
+          "triangle_count": 6144,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.2,
+    "last_model_z": 33.8,
+    "layers_including_support": 169,
+    "model_layers": 169,
+    "xy_extrusion_bounds": [
+      62.766,
+      109.333,
+      193.235,
+      142.506
+    ],
+    "edge_mm": 62.76,
+    "excluded_corner_mm": 114.03,
+    "estimated_first_model_contact_mm2": 6.7,
+    "features_g": {
+      "Inner wall": 7.824,
+      "Outer wall": 3.724,
+      "Overhang wall": 0.057,
+      "Top surface": 0.05,
+      "Gap infill": 0.002,
+      "Brim": 0.023,
+      "Support": 0.354,
+      "Support interface": 0.205,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "J-FR-L",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 0,
+          "sliced_time_with_cache": 0,
+          "triangle_count": 6680,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.4,
+    "last_model_z": 34.2,
+    "layers_including_support": 175,
+    "model_layers": 170,
+    "xy_extrusion_bounds": [
+      48.372,
+      78.776,
+      210.488,
+      173.121
+    ],
+    "edge_mm": 45.51,
+    "excluded_corner_mm": 83.17,
+    "estimated_first_model_contact_mm2": 0.0,
+    "features_g": {
+      "Inner wall": 14.461,
+      "Outer wall": 5.584,
+      "Overhang wall": 0.054,
+      "Internal solid infill": 2.373,
+      "Top surface": 0.005,
+      "Gap infill": 0.997,
+      "Brim": 0.017,
+      "Support": 5.158,
+      "Support interface": 1.667,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "J-FR-R",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 1,
+          "sliced_time_with_cache": 1,
+          "triangle_count": 6728,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.4,
+    "last_model_z": 34.2,
+    "layers_including_support": 173,
+    "model_layers": 170,
+    "xy_extrusion_bounds": [
+      45.512,
+      78.776,
+      207.628,
+      173.122
+    ],
+    "edge_mm": 45.51,
+    "excluded_corner_mm": 98.88,
+    "estimated_first_model_contact_mm2": 0.0,
+    "features_g": {
+      "Inner wall": 14.461,
+      "Outer wall": 5.585,
+      "Overhang wall": 0.054,
+      "Internal solid infill": 2.376,
+      "Top surface": 0.005,
+      "Gap infill": 0.997,
+      "Brim": 0.02,
+      "Support": 5.121,
+      "Support interface": 1.683,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "J-FR-U",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 0,
+          "sliced_time_with_cache": 0,
+          "triangle_count": 2828,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.4,
+    "last_model_z": 41.6,
+    "layers_including_support": 208,
+    "model_layers": 207,
+    "xy_extrusion_bounds": [
+      99.34,
+      112.554,
+      158.711,
+      139.448
+    ],
+    "edge_mm": 97.29,
+    "excluded_corner_mm": 130.84,
+    "estimated_first_model_contact_mm2": 0.0,
+    "features_g": {
+      "Inner wall": 4.351,
+      "Outer wall": 2.106,
+      "Overhang wall": 0.013,
+      "Top surface": 0.006,
+      "Gap infill": 0.306,
+      "Brim": 0.009,
+      "Support": 0.237,
+      "Support interface": 0.151,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "SH-L",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 6,
+          "sliced_time_with_cache": 4,
+          "triangle_count": 66784,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.2,
+    "last_model_z": 207.0,
+    "layers_including_support": 1035,
+    "model_layers": 1035,
+    "xy_extrusion_bounds": [
+      56.948,
+      10.75,
+      199.079,
+      241.242
+    ],
+    "edge_mm": 10.75,
+    "excluded_corner_mm": 65.85,
+    "estimated_first_model_contact_mm2": 1152.3,
+    "features_g": {
+      "Inner wall": 195.97,
+      "Outer wall": 61.54,
+      "Overhang wall": 0.049,
+      "Sparse infill": 40.599,
+      "Internal solid infill": 3.954,
+      "Top surface": 0.54,
+      "Bridge": 0.04,
+      "Internal Bridge": 0.517,
+      "Gap infill": 0.882,
+      "Brim": 0.623,
+      "Support": 2.401,
+      "Support interface": 0.064,
+      "Custom": 0.097
+    }
+  },
+  {
+    "id": "SH-R",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 0,
+      "layer_height": 0.20000000298023224,
+      "plate_index": 0,
+      "prepare_time": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "id": 1,
+          "sliced_time": 7,
+          "sliced_time_with_cache": 5,
+          "triangle_count": 66784,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "strict_mode": false,
+      "wall_loops": 4,
+      "warnings": []
+    },
+    "first_model_z": 0.2,
+    "last_model_z": 207.0,
+    "layers_including_support": 1035,
+    "model_layers": 1035,
+    "xy_extrusion_bounds": [
+      56.946,
+      10.732,
+      199.052,
+      241.207
+    ],
+    "edge_mm": 10.73,
+    "excluded_corner_mm": 38.95,
+    "estimated_first_model_contact_mm2": 1152.3,
+    "features_g": {
+      "Inner wall": 195.97,
+      "Outer wall": 61.54,
+      "Overhang wall": 0.049,
+      "Sparse infill": 40.596,
+      "Internal solid infill": 3.961,
+      "Top surface": 0.54,
+      "Bridge": 0.04,
+      "Internal Bridge": 0.515,
+      "Gap infill": 0.882,
+      "Brim": 0.626,
+      "Support": 2.382,
+      "Support interface": 0.064,
+      "Custom": 0.097
+    }
+  }
+]

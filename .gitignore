@@ -1,0 +1,8 @@
+.work/
+.venv/
+__pycache__/
+*.blend[0-9]*
+*.gcode
+*.3mf
+*.log
+*.pkl

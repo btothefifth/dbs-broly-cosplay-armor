@@ -1,0 +1,26 @@
+{
+  "units": "mm",
+  "status": "Draft design dimensions only. No tape measurements used as diameters.",
+  "proxy": {
+    "hem_width_depth": [334,258],
+    "lower_rib_width_depth": [376,300],
+    "chest_width_depth": [430,343],
+    "rib_z": 135,
+    "chest_z": 245,
+    "neck_base_width": 154,
+    "acromion_span": 450,
+    "deltoid_span": 556,
+    "shoulder_z": 379,
+    "shoulder_drop": 32,
+    "armpit_z": 234
+  },
+  "shell": {
+    "ease": 14.0, "wall": 3.8,
+    "split_z": 205, "closure_half_gap_angle": 0.073,
+    "neck_front_z": 310, "neck_back_station": 375,
+    "shoulder_rise": 113, "arm_sill_z": 181,
+    "cap_root": 190, "cap_length": 207, "cap_radius": 102,
+    "cap_lift": 53, "cap_base_z": 324,
+    "registration_per_side": 0.30, "bond_gap": 0.55
+  }
+}

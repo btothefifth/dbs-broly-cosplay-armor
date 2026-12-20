@@ -1,0 +1,622 @@
+[
+  {
+    "id": "J-BK-D",
+    "faces": 8204,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 13.515,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      172.113,
+      40.464,
+      35.528
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "J-BK-L",
+    "faces": 6680,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 14.929,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      166.671,
+      75.95,
+      31.297
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "J-BK-R",
+    "faces": 6728,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 14.929,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      166.671,
+      75.95,
+      31.297
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "J-BK-U",
+    "faces": 5972,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 12.483,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      123.23,
+      44.71,
+      39.298
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "J-FR-D",
+    "faces": 6144,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 10.072,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      127.522,
+      27.96,
+      33.728
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "J-FR-L",
+    "faces": 6680,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 20.104,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      159.09,
+      94.918,
+      34.437
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "J-FR-R",
+    "faces": 6728,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 20.103,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      159.09,
+      94.918,
+      34.437
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "J-FR-U",
+    "faces": 2828,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 5.864,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      57.784,
+      20.247,
+      41.734
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "CP-20",
+    "faces": 12,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 8.0,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      20.0,
+      20.0,
+      20.0
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "CP-FIT",
+    "faces": 3900,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 20.57,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      193.134,
+      104.803,
+      21.942
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "CP-H2",
+    "faces": 468,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 2.113,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      27.0,
+      24.0,
+      3.8
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "CP-H3",
+    "faces": 600,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 2.091,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      27.0,
+      24.0,
+      3.8
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "CP-H4",
+    "faces": 732,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 2.069,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      27.0,
+      24.0,
+      3.8
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "CP-PIN",
+    "faces": 2460,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 1.658,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      22.0,
+      22.0,
+      6.55
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "CP-SEAM-A",
+    "faces": 1928,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 9.978,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      61.197,
+      56.823,
+      31.689
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "CP-SEAM-B",
+    "faces": 1928,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 10.33,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      59.536,
+      74.226,
+      30.0
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "CP-SPLICE",
+    "faces": 2324,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 6.571,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      53.887,
+      66.286,
+      32.456
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "CP-WEB",
+    "faces": 4040,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 10.251,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      22.528,
+      44.284,
+      62.567
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "IN-BD",
+    "faces": 27740,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 101.919,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      168.229,
+      29.874,
+      120.878
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "IN-BU",
+    "faces": 24980,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 122.698,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      179.218,
+      69.098,
+      134.609
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "IN-F",
+    "faces": 27112,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 110.054,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      159.848,
+      33.708,
+      135.906
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "SH-L",
+    "faces": 66784,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 335.975,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      142.54,
+      225.383,
+      207.0
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "SH-R",
+    "faces": 66784,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 335.975,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      142.54,
+      225.383,
+      207.0
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "BK-L-D",
+    "faces": 64368,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 227.16,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      209.83,
+      207.011,
+      205.503
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "BK-L-U",
+    "faces": 44656,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 217.345,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      208.366,
+      214.044,
+      216.4
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "BK-R-D",
+    "faces": 64444,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 227.156,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      209.83,
+      207.011,
+      205.503
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "BK-R-U",
+    "faces": 44512,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 217.363,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      208.366,
+      214.039,
+      216.4
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "FR-L-D",
+    "faces": 61252,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 235.023,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      203.953,
+      195.806,
+      205.951
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "FR-L-U",
+    "faces": 35564,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 201.822,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      213.704,
+      212.054,
+      216.4
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "FR-R-D",
+    "faces": 61256,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 235.029,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      203.953,
+      195.806,
+      205.951
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "FR-R-U",
+    "faces": 35564,
+    "closed": true,
+    "winding": true,
+    "components": 1,
+    "volume_cm3": 201.822,
+    "degenerate": 0,
+    "intersections": 0,
+    "extents": [
+      213.704,
+      212.054,
+      216.4
+    ],
+    "bed_min": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+]

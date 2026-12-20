@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "units": "mm",
+  "status": "provisional_requires_user_confirmation",
+  "fit_notes": "Chest circumference only is supplied; confirm measurement method and underlayer. All nulls require measurement or documented provisional assumptions. Left and right may differ. Do not infer torso width or depth from chest circumference alone.",
+  "wearer": {
+    "description": "Slim/muscular build, user-provided",
+    "chest_circumference_relaxed_mm": 1219.2,
+    "chest_circumference_source": "Supplied circumference. Conditions unconfirmed.",
+    "chest_circumference_inhaled_mm": null,
+    "chest_width_mm": null,
+    "chest_depth_mm": null,
+    "lower_rib_circumference_mm": null,
+    "lower_rib_width_mm": null,
+    "lower_rib_depth_mm": null,
+    "lower_rib_z_relative_to_chest_mm": null,
+    "armor_hem_circumference_mm": null,
+    "armor_hem_width_mm": null,
+    "armor_hem_depth_mm": null,
+    "chest_to_armor_hem_vertical_mm": null,
+    "shoulder_acromion_breadth_mm": null,
+    "outer_deltoid_breadth_mm": null,
+    "shoulder_slope_horizontal_run_mm": null,
+    "shoulder_slope_vertical_drop_mm": null,
+    "front_notch_to_hem_vertical_mm": null,
+    "front_notch_to_hem_surface_mm": null,
+    "rear_C7_to_hem_vertical_mm": null,
+    "rear_C7_to_hem_surface_mm": null,
+    "neck_base_circumference_mm": null,
+    "neck_base_width_mm": null,
+    "shoulder_to_armpit_vertical_mm": null,
+    "upper_arm_circumference_left_mm": null,
+    "upper_arm_circumference_right_mm": null,
+    "height_mm_optional": null,
+    "underlayer_description": null,
+    "measurement_uncertainty_mm": null
+  },
+  "optional_companion_pieces": {
+    "forearm_circumference_top_left_mm": null,
+    "forearm_circumference_bottom_left_mm": null,
+    "forearm_circumference_top_right_mm": null,
+    "forearm_circumference_bottom_right_mm": null,
+    "forearm_length_left_mm": null,
+    "forearm_length_right_mm": null,
+    "forearm_cross_sections_left": null,
+    "forearm_cross_sections_right": null,
+    "hand_breadth_left_mm": null,
+    "hand_breadth_right_mm": null,
+    "shin_top_circumference_left_mm": null,
+    "shin_mid_circumference_left_mm": null,
+    "shin_bottom_circumference_left_mm": null,
+    "shin_top_circumference_right_mm": null,
+    "shin_mid_circumference_right_mm": null,
+    "shin_bottom_circumference_right_mm": null,
+    "shin_length_left_mm": null,
+    "shin_length_right_mm": null,
+    "shin_cross_sections_left": null,
+    "shin_cross_sections_right": null,
+    "shoe_length_left_mm": null,
+    "shoe_length_right_mm": null,
+    "shoe_width_left_mm": null,
+    "shoe_width_right_mm": null,
+    "shoe_toe_height_left_mm": null,
+    "shoe_toe_height_right_mm": null
+  },
+  "initial_design_assumptions_not_body_measurements": {
+    "initial_total_radial_clearance_mm_range": [
+      10,
+      15
+    ],
+    "initial_padding_thickness_mm_range": [
+      5,
+      8
+    ],
+    "initial_shell_wall_thickness_mm_range": [
+      3,
+      4
+    ],
+    "joint_clearance_per_side_coupon_variants_mm": [
+      0.2,
+      0.3,
+      0.4
+    ],
+    "notes": "Starting hypotheses only. Verify combined padding, clothing and free motion allowance. Adjust after coupons and on-body fitting."
+  },
+  "printer": {
+    "model_assumption": "Provisional P1S 0.4 mm, textured PEI, Bambu PETG HF. Actual machine and spool unconfirmed.",
+    "nominal_build_volume_xyz_mm": [
+      256,
+      256,
+      256
+    ],
+    "preferred_early_oriented_part_envelope_xyz_mm": [
+      235,
+      235,
+      235
+    ],
+    "nozzle_diameter_mm_assumed": 0.4,
+    "filament_diameter_mm": 1.75,
+    "primary_filament_starting_choice": "PETG",
+    "no_slicer_verification_yet": false
+  }
+}
