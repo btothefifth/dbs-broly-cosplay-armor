@@ -24,7 +24,8 @@ def plate(r):
     head=data[:data.index(b'; CONFIG_BLOCK_END')].decode()
     for f in ['printer_model = Bambu Lab P1S','nozzle_diameter = 0.4','curr_bed_type = Textured PEI Plate','filament_settings_id = "Bambu PETG HF @BBL P1S 0.4 nozzle"','bed_exclude_area = 0x0,18x0,18x28,0x28','printable_height = 250','enable_arc_fitting = disabled','wall_loops = 4','layer_height = 0.2']:
         assert f in head,(k,f)
-    support='off' if '; enable_support = 0' in head else ('tree' if '; support_type = tree(auto)' in head else 'normal')+' auto 32 deg + 5 mm outer brim'
+    angle=re.search(r'^; support_threshold_angle = ([0-9.]+)',head,re.M).group(1)
+    support='off' if '; enable_support = 0' in head else ('tree' if '; support_type = tree(auto)' in head else 'normal')+f' auto {angle} deg + 5 mm outer brim'
     segments=data.split(b'; CHANGE_LAYER')[1:]
     bounds=[]; selection=[]
     # Positive relative extrusion moves, excluding printer macros.

@@ -119,23 +119,18 @@ def surface(u,v,front):
         lobe*=1-.71*ramp((w-146)/75)
         pec=lobe*ramp((v-line+12)/43)
         pec-=4.0*exp(-((v-line+4)/13)**2)*ramp((w-60)/40)*ramp((218-w)/45)
-        # Three interdigitating serratus slips sweep from the lower ribs towards
-        # the axillary fold. A broad oblique pad carries their tapered ends.
-        ribs=9*exp(-((w-182)/87)**2-((v-116)/75)**2)
-        for i in range(3):
-            start=89+14*i
-            span=151-10*i
-            q=clip((w-start)/span,0,1)
-            axis=128-36*i+(69-9*i)*(1-(1-q)**1.55)
-            width=10.5+9*q
-            taper=ramp(q/.27)*ramp((1-q)/.31)
-            ribs+=taper*(15-2.2*i)*exp(-((v-axis)/width)**2)
-        flank=15*exp(-((w-241)/60)**2-((v-151)/66)**2)
+        # One broad side plane rolls down from the pec to the lat. Its lower
+        # edge meets the rear sweep across the opening for the side straps.
+        fold=194-119*ramp((w-83)/218)
+        spread=ramp((w-78)/92)
+        flank=spread*(25+7*exp(-((w-228)/65)**2))
+        flank*=ramp((v-fold+12)/46)*exp(-((v-159)/83)**2)
+        flank-=3.2*spread*exp(-((v-fold+1)/14)**2)
         chest_pad=3.8*exp(-((w-99)/68)**2-((v-195)/46)**2)
         clavicle=(6.8*exp(-((v-285-.32*(w-80))/26)**2)
                   -3.1*exp(-((v-266-.32*(w-80))/14)**2))
         clavicle*=ramp((w-18)/56)*ramp((202-w)/44)
-        bulge=pec+flank+ribs+chest_pad+clavicle
+        bulge=pec+flank+chest_pad+clavicle
     else:
         # Paired scapular domes roll into the lats above an oblique lower edge.
         line=70+104*exp(-(w/118)**2)+28*exp(-((w-249)/50)**2)

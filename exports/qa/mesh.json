@@ -85,13 +85,13 @@
     "closed": true,
     "winding": true,
     "components": 1,
-    "volume_cm3": 10.072,
+    "volume_cm3": 10.056,
     "degenerate": 0,
     "intersections": 0,
     "extents": [
-      127.522,
-      27.96,
-      33.728
+      127.527,
+      28.013,
+      33.708
     ],
     "bed_min": [
       0.0,
@@ -105,13 +105,13 @@
     "closed": true,
     "winding": true,
     "components": 1,
-    "volume_cm3": 20.104,
+    "volume_cm3": 20.734,
     "degenerate": 0,
     "intersections": 0,
     "extents": [
-      159.09,
-      94.918,
-      34.437
+      163.757,
+      89.349,
+      33.385
     ],
     "bed_min": [
       0.0,
@@ -125,13 +125,13 @@
     "closed": true,
     "winding": true,
     "components": 1,
-    "volume_cm3": 20.103,
+    "volume_cm3": 20.734,
     "degenerate": 0,
     "intersections": 0,
     "extents": [
-      159.09,
-      94.918,
-      34.437
+      163.757,
+      89.349,
+      33.385
     ],
     "bed_min": [
       0.0,
@@ -145,13 +145,13 @@
     "closed": true,
     "winding": true,
     "components": 1,
-    "volume_cm3": 5.864,
+    "volume_cm3": 5.863,
     "degenerate": 0,
     "intersections": 0,
     "extents": [
-      57.784,
-      20.247,
-      41.734
+      57.783,
+      20.27,
+      41.733
     ],
     "bed_min": [
       0.0,
@@ -185,13 +185,13 @@
     "closed": true,
     "winding": true,
     "components": 1,
-    "volume_cm3": 20.57,
+    "volume_cm3": 20.687,
     "degenerate": 0,
     "intersections": 0,
     "extents": [
-      193.134,
-      104.803,
-      21.942
+      197.755,
+      99.114,
+      22.241
     ],
     "bed_min": [
       0.0,
@@ -285,13 +285,13 @@
     "closed": true,
     "winding": true,
     "components": 1,
-    "volume_cm3": 9.978,
+    "volume_cm3": 12.02,
     "degenerate": 0,
     "intersections": 0,
     "extents": [
-      61.197,
-      56.823,
-      31.689
+      70.217,
+      53.152,
+      32.079
     ],
     "bed_min": [
       0.0,
@@ -305,12 +305,12 @@
     "closed": true,
     "winding": true,
     "components": 1,
-    "volume_cm3": 10.33,
+    "volume_cm3": 10.252,
     "degenerate": 0,
     "intersections": 0,
     "extents": [
-      59.536,
-      74.226,
+      64.869,
+      66.371,
       30.0
     ],
     "bed_min": [
@@ -325,13 +325,13 @@
     "closed": true,
     "winding": true,
     "components": 1,
-    "volume_cm3": 6.571,
+    "volume_cm3": 6.827,
     "degenerate": 0,
     "intersections": 0,
     "extents": [
-      53.887,
-      66.286,
-      32.456
+      60.158,
+      61.111,
+      31.699
     ],
     "bed_min": [
       0.0,
@@ -345,13 +345,13 @@
     "closed": true,
     "winding": true,
     "components": 1,
-    "volume_cm3": 10.251,
+    "volume_cm3": 10.205,
     "degenerate": 0,
     "intersections": 0,
     "extents": [
-      22.528,
-      44.284,
-      62.567
+      23.028,
+      44.349,
+      62.485
     ],
     "bed_min": [
       0.0,
@@ -405,13 +405,13 @@
     "closed": true,
     "winding": true,
     "components": 1,
-    "volume_cm3": 110.054,
+    "volume_cm3": 110.473,
     "degenerate": 0,
     "intersections": 0,
     "extents": [
-      159.848,
-      33.708,
-      135.906
+      159.76,
+      34.724,
+      135.9
     ],
     "bed_min": [
       0.0,
@@ -545,13 +545,13 @@
     "closed": true,
     "winding": true,
     "components": 1,
-    "volume_cm3": 235.023,
+    "volume_cm3": 234.959,
     "degenerate": 0,
     "intersections": 0,
     "extents": [
-      203.953,
-      195.806,
-      205.951
+      216.141,
+      195.779,
+      205.81
     ],
     "bed_min": [
       0.0,
@@ -565,12 +565,12 @@
     "closed": true,
     "winding": true,
     "components": 1,
-    "volume_cm3": 201.822,
+    "volume_cm3": 202.984,
     "degenerate": 0,
     "intersections": 0,
     "extents": [
-      213.704,
-      212.054,
+      221.605,
+      211.946,
       216.4
     ],
     "bed_min": [
@@ -585,13 +585,13 @@
     "closed": true,
     "winding": true,
     "components": 1,
-    "volume_cm3": 235.029,
+    "volume_cm3": 234.969,
     "degenerate": 0,
     "intersections": 0,
     "extents": [
-      203.953,
-      195.806,
-      205.951
+      216.141,
+      195.779,
+      205.81
     ],
     "bed_min": [
       0.0,
@@ -605,12 +605,12 @@
     "closed": true,
     "winding": true,
     "components": 1,
-    "volume_cm3": 201.822,
+    "volume_cm3": 202.984,
     "degenerate": 0,
     "intersections": 0,
     "extents": [
-      213.704,
-      212.054,
+      221.605,
+      211.946,
       216.4
     ],
     "bed_min": [

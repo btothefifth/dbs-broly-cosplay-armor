@@ -1,6 +1,6 @@
 # Fitting the provisional shell
 
-**Stop before a full print.** Only the 48 in (1219.2 mm) chest circumference was supplied. Posture, tape placement, clothing and breathing phase are unknown. The wearer chose provisional sizing and deferred accessories. The initial silhouette was accepted, then more pectoral and serratus detail was requested. The revised shape has no on-body approval.
+**Stop before a full print.** Only the 48 in (1219.2 mm) chest circumference was supplied. Posture, tape placement, clothing and breathing phase are unknown. The wearer chose provisional sizing and deferred accessories. The front follows a single smooth sweep under each pec, with revised matching internal splices. The revised shape has no on-body approval.
 
 ## Working dimensions
 

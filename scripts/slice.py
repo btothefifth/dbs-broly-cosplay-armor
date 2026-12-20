@@ -28,7 +28,7 @@ def run(path):
     out=work/key
     out.mkdir(exist_ok=True)
     flags=(path.parent.name in ['torso','connectors','shoulders','inserts'] or 'FIT' in key or 'SEAM' in key or key in ('CP-SPLICE','CP-WEB'))
-    settings=dict(proc,wall_loops='4',sparse_infill_density='15%',top_shell_layers='5',bottom_shell_layers='5',curr_bed_type='Textured PEI Plate',enable_support=str(int(flags)),enable_arc_fitting='disabled',support_type='tree(auto)' if (key.endswith('-U') and not key.startswith('J') and key!='BK-R-U') or key.startswith('SH-') else 'normal(auto)',support_threshold_angle='32',support_on_build_plate_only='0',brim_type='outer_only' if flags else 'no_brim',brim_width='5',enable_prime_tower='0')
+    settings=dict(proc,wall_loops='4',sparse_infill_density='15%',top_shell_layers='5',bottom_shell_layers='5',curr_bed_type='Textured PEI Plate',enable_support=str(int(flags)),enable_arc_fitting='disabled',support_type='tree(auto)' if (key.endswith('-U') and not key.startswith('J') and key!='BK-R-U') or key.startswith('SH-') else 'normal(auto)',support_threshold_angle='35' if key=='FR-R-U' else '32',support_on_build_plate_only='0',brim_type='outer_only' if flags else 'no_brim',brim_width='5',enable_prime_tower='0')
     pro=save(key+'/process',settings)
     cmd=[str(orca),'--load-settings',mach+';'+pro,'--load-filaments',fil,'--orient','0','--arrange','1','--slice','0','--export-statistics','--outputdir',str(out),'--export-settings',str(out/'effective.json'),str(path.resolve())]
     with (out/'log').open('w') as f:
